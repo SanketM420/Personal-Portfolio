@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#050508">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="description"
+        content="Sanket Mathapati - CSE Student | Data Analyst | Machine Learning & AI Enthusiast. Portfolio showcasing projects, skills, and achievements.">
+    <title>Sanket Mathapati | CSE Student & Data Analyst</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Interactive Cursor Gradient -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+    <!-- Animated Background Particles -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <div class="logo-icon"><span>S</span></div>
+                <span class="logo-text">Sanket<span class="logo-dot">.</span></span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#certificates" class="nav-link">Certificates</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <a href="#contact" class="nav-cta">Let's Talk →</a>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-mesh"></div>
+        <div class="hero-grid-bg"></div>
+        <div class="hero-glow hero-glow-1"></div>
+        <div class="hero-glow hero-glow-2"></div>
+        <div class="hero-glow hero-glow-3"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="hero-line-sm">Hi, I'm</span>
+                <span class="hero-line-lg">Sanket</span>
+                <span class="hero-line-lg">Mathapati<span class="hero-cursor">_</span></span>
+            </h1>
+            <p class="hero-tagline">I build <strong>data-driven solutions</strong> and <strong>intelligent
+                    systems</strong><br>that create real-world impact.</p>
+            <div class="hero-roles">
+                <span class="role-tag"><span class="role-dot"></span>CSE Student</span>
+                <span class="role-tag"><span class="role-dot role-dot-2"></span>Data Analyst</span>
+                <span class="role-tag"><span class="role-dot role-dot-3"></span>ML Enthusiast</span>
+            </div>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">
+                    <span>View My Projects</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2.5">
+                        <path d="M7 17l9.2-9.2M17 17V7H7" />
+                    </svg>
+                </a>
+                <a href="#contact" class="btn btn-glass">
+                    <span>Get In Touch</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2.5">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Open to Work
+            </div>
+            <div class="hero-social">
+                <a href="https://github.com/SanketM420" target="_blank" class="social-link" aria-label="GitHub">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                        fill="currentColor">
+                        <path
+                            d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                    </svg>
+                </a>
+                <a href="https://www.linkedin.com/in/sanket-mathapati" target="_blank" class="social-link"
+                    aria-label="LinkedIn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                        fill="currentColor">
+                        <path
+                            d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                    </svg>
+                </a>
+                <a href="mailto:sanketmathapati470@gmail.com" class="social-link" aria-label="Email">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2">
+                        <rect x="2" y="4" width="20" height="16" rx="2" />
+                        <path d="M22 7l-10 7L2 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <span class="section-tag">Who Am I?</span>
+                <h2 class="section-title">About Me</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-image-wrapper">
+                    <div class="about-image-card">
+                        <img src="sanket.jpg" alt="Sanket Mathapati" class="profile-photo">
+                        <div class="image-overlay"></div>
+                    </div>
+                    <div class="about-float-badge">
+                        <div class="float-badge-inner">
+                            <span class="fb-number">4+</span>
+                            <span class="fb-text">Projects<br>Built</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3 class="about-heading">Final-Year CSE Student Passionate About <span class="gradient-text">AI &
+                            Data Science</span></h3>
+                    <p class="about-desc">
+                        I am a final-year Computer Science Engineering student at <span class="gradient-text">KS
+                            Institute of Technology, Bangalore</span>, with a strong interest in Data Analytics, Machine
+                        Learning, and AI-driven solutions.
+                    </p>
+                    <p class="about-desc">
+                        I enjoy working with real-world datasets, building predictive models, and developing intelligent
+                        applications that solve practical problems in healthcare and agriculture. My goal is to grow as
+                        a data professional and contribute to impactful, data-driven innovations.
+                    </p>
+                    <div class="about-stats-row">
+                        <div class="about-stat">
+                            <div class="as-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                                    <polyline points="22 4 12 14.01 9 11.01" />
+                                </svg></div>
+                            <div class="as-info"><span class="as-num">4+</span><span class="as-label">Projects</span>
+                            </div>
+                        </div>
+                        <div class="about-stat">
+                            <div class="as-icon as-icon-2"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="8" r="7" />
+                                    <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88" />
+                                </svg></div>
+                            <div class="as-info"><span class="as-num">3</span><span
+                                    class="as-label">Certifications</span></div>
+                        </div>
+                        <div class="about-stat">
+                            <div class="as-icon as-icon-3"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                </svg></div>
+                            <div class="as-info"><span class="as-num">10+</span><span class="as-label">Skills</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <span class="section-tag">My Work</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <!-- Featured Project -->
+            <div class="project-featured">
+                <div class="pf-visual">
+                    <div class="pf-visual-bg"></div>
+                    <div class="pf-icon-group">
+                        <div class="pf-float-icon pf-fi-1">🧬</div>
+                        <div class="pf-float-icon pf-fi-2">🤖</div>
+                        <div class="pf-float-icon pf-fi-3">📊</div>
+                    </div>
+                    <div class="pf-chart">
+                        <div class="pf-bar" style="--h:40%;--d:0s"></div>
+                        <div class="pf-bar" style="--h:65%;--d:0.1s"></div>
+                        <div class="pf-bar" style="--h:50%;--d:0.2s"></div>
+                        <div class="pf-bar" style="--h:85%;--d:0.3s"></div>
+                        <div class="pf-bar" style="--h:70%;--d:0.4s"></div>
+                        <div class="pf-bar" style="--h:55%;--d:0.5s"></div>
+                        <div class="pf-bar" style="--h:90%;--d:0.6s"></div>
+                    </div>
+                    <div class="pf-badge">⭐ Main Project</div>
+                </div>
+                <div class="pf-info">
+                    <div class="pf-label">AI / Healthcare / Machine Learning</div>
+                    <h3 class="pf-title">AI-Based Ayurveda Dosha Analysis for Cancer Prevention</h3>
+                    <p class="pf-desc">Developed an AI-driven system that integrates Machine Learning with Ayurvedic
+                        principles to predict body doshas (Vata, Pitta, Kapha) using patient health metrics. Provides
+                        personalized preventive health recommendations using Random Forest and SVM algorithms.</p>
+                    <div class="pf-tech">
+                        <span>Python</span><span>Machine Learning</span><span>Random
+                            Forest</span><span>SVM</span><span>Flask</span>
+                    </div>
+                    <div class="pf-status"><span class="status-dot"></span>In Development</div>
+                </div>
+            </div>
+
+            <!-- Other Projects Grid -->
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="pc-visual pc-v2">
+                        <div class="pc-emoji">🖼️</div>
+                        <div class="pc-pattern">
+                            <div class="pc-circle"></div>
+                            <div class="pc-circle pc-c2"></div>
+                            <div class="pc-circle pc-c3"></div>
+                        </div>
+                    </div>
+                    <div class="pc-body">
+                        <h3>Image Captioning & Semantic Segmentation</h3>
+                        <p>CNN-RNN deep learning model for automated image captioning and semantic segmentation on 5000+
+                            images with real-time web interface.</p>
+                        <div class="pc-tags"><span>Python</span><span>CNN</span><span>RNN</span><span>TensorFlow</span>
+                        </div>
+                        <div class="pc-footer"><span class="status-dot"></span>In Development</div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="pc-visual pc-v3">
+                        <div class="pc-emoji">📈</div>
+                        <div class="pc-wave">
+                            <svg viewBox="0 0 200 80" preserveAspectRatio="none">
+                                <path d="M0 60 C30 20, 60 70, 100 40 S160 10, 200 50" fill="none"
+                                    stroke="url(#waveGrad)" stroke-width="3" />
+                                <defs>
+                                    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" stop-color="#ec4899" />
+                                        <stop offset="100%" stop-color="#f59e0b" />
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="pc-body">
+                        <h3>Time Series Analysis & Stock Market Forecasting</h3>
+                        <p>Time series analysis on 5+ years of stock data. Built ARIMA & Exponential Smoothing models to
+                            predict 30-day trends with high accuracy.</p>
+                        <div class="pc-tags"><span>Python</span><span>Pandas</span><span>ARIMA</span><span>Data
+                                Viz</span></div>
+                        <div class="pc-footer"><span class="status-dot"></span>In Development</div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="pc-visual pc-v4">
+                        <div class="pc-emoji">🌾</div>
+                        <div class="pc-dots-grid">
+                            <span></span><span></span><span></span><span></span>
+                            <span></span><span></span><span></span><span></span>
+                            <span></span><span></span><span></span><span></span>
+                        </div>
+                        <div class="pc-mini-badge">Mini Project</div>
+                    </div>
+                    <div class="pc-body">
+                        <h3>Agriculture Assistant Website</h3>
+                        <p>Digital platform for farmers with real-time crop prices, weather forecasts, and direct
+                            farmer-to-buyer communication.</p>
+                        <div class="pc-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>APIs</span>
+                        </div>
+                        <div class="pc-footer"><span class="status-dot"></span>In Development</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <span class="section-tag">My Toolkit</span>
+                <h2 class="section-title">Skills & Technologies</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="skills-layout">
+                <div class="skill-card" style="--card-color: var(--primary); --card-rgb: var(--primary-rgb)">
+                    <div class="sc-header">
+                        <div class="sc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <polyline points="16 18 22 12 16 6" />
+                                <polyline points="8 6 2 12 8 18" />
+                            </svg></div>
+                        <h3>Programming</h3>
+                    </div>
+                    <div class="sc-tags"><span>Python</span><span>JavaScript</span><span>HTML</span><span>CSS</span>
+                    </div>
+                    <div class="sc-glow"></div>
+                </div>
+                <div class="skill-card" style="--card-color: var(--secondary); --card-rgb: var(--secondary-rgb)">
+                    <div class="sc-header">
+                        <div class="sc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10" />
+                                <line x1="2" y1="12" x2="22" y2="12" />
+                                <path
+                                    d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                            </svg></div>
+                        <h3>Web Technologies</h3>
+                    </div>
+                    <div class="sc-tags">
+                        <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive</span>
+                    </div>
+                    <div class="sc-glow"></div>
+                </div>
+                <div class="skill-card" style="--card-color: var(--accent); --card-rgb: var(--accent-rgb)">
+                    <div class="sc-header">
+                        <div class="sc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <line x1="12" y1="20" x2="12" y2="10" />
+                                <line x1="18" y1="20" x2="18" y2="4" />
+                                <line x1="6" y1="20" x2="6" y2="16" />
+                            </svg></div>
+                        <h3>Data & ML</h3>
+                    </div>
+                    <div class="sc-tags"><span>Data Analysis</span><span>Machine Learning</span><span>Time
+                            Series</span><span>Visualization</span></div>
+                    <div class="sc-glow"></div>
+                </div>
+                <div class="skill-card" style="--card-color: var(--yellow); --card-rgb: var(--yellow-rgb)">
+                    <div class="sc-header">
+                        <div class="sc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+                            </svg></div>
+                        <h3>Tools</h3>
+                    </div>
+                    <div class="sc-tags"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Jupyter</span>
+                    </div>
+                    <div class="sc-glow"></div>
+                </div>
+                <div class="skill-card" style="--card-color: var(--green); --card-rgb: var(--green-rgb)">
+                    <div class="sc-header">
+                        <div class="sc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <ellipse cx="12" cy="5" rx="9" ry="3" />
+                                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                            </svg></div>
+                        <h3>Databases</h3>
+                    </div>
+                    <div class="sc-tags"><span>MySQL</span></div>
+                    <div class="sc-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section class="certificates" id="certificates">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">04</span>
+                <span class="section-tag">Achievements</span>
+                <h2 class="section-title">Certifications</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="cert-timeline">
+                <div class="cert-item">
+                    <div class="ci-marker">
+                        <div class="ci-dot"></div>
+                    </div>
+                    <div class="ci-card">
+                        <div class="ci-icon">🎓</div>
+                        <div class="ci-content">
+                            <span class="ci-year">2025</span>
+                            <h3>Data Analyst & Data Science Internship</h3>
+                            <p>Zidio Development Company</p>
+                        </div>
+                        <div class="ci-shine"></div>
+                    </div>
+                </div>
+                <div class="cert-item">
+                    <div class="ci-marker">
+                        <div class="ci-dot ci-dot-2"></div>
+                    </div>
+                    <div class="ci-card">
+                        <div class="ci-icon">💻</div>
+                        <div class="ci-content">
+                            <span class="ci-year">2025</span>
+                            <h3>The Joy of Computing Using Python</h3>
+                            <p>NPTEL</p>
+                        </div>
+                        <div class="ci-shine"></div>
+                    </div>
+                </div>
+                <div class="cert-item">
+                    <div class="ci-marker">
+                        <div class="ci-dot ci-dot-3"></div>
+                    </div>
+                    <div class="ci-card">
+                        <div class="ci-icon">🤖</div>
+                        <div class="ci-content">
+                            <span class="ci-year">2025</span>
+                            <h3>Machine Learning Using Python</h3>
+                            <p>Infosys Springboard</p>
+                        </div>
+                        <div class="ci-shine"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interests Section -->
+    <section class="interests" id="interests">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">05</span>
+                <span class="section-tag">Passions</span>
+                <h2 class="section-title">Areas of Interest</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="interests-orbit">
+                <div class="io-card" style="--io-color: var(--primary); --io-rgb: var(--primary-rgb)">
+                    <div class="io-icon">🤖</div>
+                    <h3>AI & Machine Learning</h3>
+                    <p>Building intelligent systems that learn and adapt</p>
+                </div>
+                <div class="io-card" style="--io-color: var(--accent); --io-rgb: var(--accent-rgb)">
+                    <div class="io-icon">📊</div>
+                    <h3>Data Science</h3>
+                    <p>Transforming raw data into meaningful insights</p>
+                </div>
+                <div class="io-card" style="--io-color: var(--secondary); --io-rgb: var(--secondary-rgb)">
+                    <div class="io-icon">🏥</div>
+                    <h3>Healthcare AI</h3>
+                    <p>AI-powered solutions for better health outcomes</p>
+                </div>
+                <div class="io-card" style="--io-color: var(--yellow); --io-rgb: var(--yellow-rgb)">
+                    <div class="io-icon">🌐</div>
+                    <h3>Web Development</h3>
+                    <p>Creating beautiful, functional web experiences</p>
+                </div>
+                <div class="io-card" style="--io-color: var(--green); --io-rgb: var(--green-rgb)">
+                    <div class="io-icon">💡</div>
+                    <h3>Open Source</h3>
+                    <p>Contributing to the developer community</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">06</span>
+                <span class="section-tag">Let's Talk</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="contact-wrapper">
+                <div class="cw-left">
+                    <h3>Let's build something <span class="gradient-text">amazing</span> together.</h3>
+                    <p>Whether you have a project, want to collaborate, or just want to say hello — my inbox is always
+                        open!</p>
+                    <div class="cw-location">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                            <circle cx="12" cy="10" r="3" />
+                        </svg>
+                        <span>Bangalore, India</span>
+                    </div>
+                </div>
+                <div class="cw-right">
+                    <a href="mailto:sanketmathapati470@gmail.com" class="contact-link">
+                        <div class="cl-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="4" width="20" height="16" rx="2" />
+                                <path d="M22 7l-10 7L2 7" />
+                            </svg></div>
+                        <div class="cl-info"><strong>Email</strong><span>sanketmathapati470@gmail.com</span></div>
+                        <div class="cl-arrow">→</div>
+                    </a>
+                    <a href="https://github.com/SanketM420" target="_blank" class="contact-link">
+                        <div class="cl-icon cl-icon-2"><svg width="24" height="24" viewBox="0 0 24 24"
+                                fill="currentColor">
+                                <path
+                                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                            </svg></div>
+                        <div class="cl-info"><strong>GitHub</strong><span>@SanketM420</span></div>
+                        <div class="cl-arrow">→</div>
+                    </a>
+                    <a href="https://www.linkedin.com/in/sanket-mathapati" target="_blank" class="contact-link">
+                        <div class="cl-icon cl-icon-3"><svg width="24" height="24" viewBox="0 0 24 24"
+                                fill="currentColor">
+                                <path
+                                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                            </svg></div>
+                        <div class="cl-info"><strong>LinkedIn</strong><span>Sanket Mathapati</span></div>
+                        <div class="cl-arrow">→</div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <span class="logo-text">Sanket<span class="logo-dot">.</span></span>
+                <p>&copy; 2026 Sanket Mathapati. Crafted with passion and code.</p>
+                <div class="footer-links">
+                    <a href="https://github.com/SanketM420" target="_blank">GitHub</a>
+                    <a href="https://www.linkedin.com/in/sanket-mathapati" target="_blank">LinkedIn</a>
+                    <a href="mailto:sanketmathapati470@gmail.com">Email</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
